@@ -1,5 +1,7 @@
 ### Carousel
 
+<img width="300" alt="Screenshot 2024-01-24 at 13 59 11" src="https://github.com/Marwaxhello/lets-jam-webapplicatie/assets/112861555/211474f4-87a2-4e3c-81c8-97c18e212a3e">
+
 
 
 
