@@ -84,7 +84,7 @@ Index 0 is waar het begint, met mijn eerste video. Daarna wordt de index voor de
 
 ### Bronnen
 
-(Hier had ik uiteindelijk niks aan)
+(Hier had ik uiteindelijk niks mee gedaan)
 
 * https://css-tricks.com/css-only-carousel/
 * https://tw-elements.com/docs/standard/components/video-carousel/
