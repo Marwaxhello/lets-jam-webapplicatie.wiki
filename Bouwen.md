@@ -1,4 +1,4 @@
-### Carousel
+### Carousel Bouwen
 
 Het maken van de kennisclips was een uitdaging, vooral het verkrijgen van alle informatie uit Hygraph bij het klikken op de 'next'-knop. Ondanks mijn inspanningen met bronnen en iframes, besloot ik alles opnieuw te bouwen. Het begon met het plaatsen van de clips via een {#each}-structuur, maar dit resulteerde in stilstaande video's naast elkaar, zonder de gewenste breedteverandering.
 
