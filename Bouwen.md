@@ -82,6 +82,29 @@ Index 0 is waar het begint, met mijn eerste video. Daarna wordt de index voor de
   };
 ```
 
+Hier haal ik mijn data uit! (+page.server.js)
+
+```js
+import { gql } from "graphql-request";
+import { hygraph } from "$lib/utils/hygraph.js";
+
+export async function load() {
+  let query = gql`
+    query VisualThinking {
+      categories(first: 10) {
+        title
+        youTubeLink
+        content {
+          html
+        }
+      }
+    }
+  `;
+
+  return await hygraph.request(query);
+}
+```
+
 ### Bronnen
 
 (Hier had ik uiteindelijk niks mee gedaan)
